@@ -1,0 +1,17 @@
+<h2>Text to Sign Converter</h2>
+
+<div class="converter-box">
+    <input 
+        type="text" 
+        ng-model="inputText" 
+        placeholder="Type any word..."
+        ng-change="convertText()"
+    >
+</div>
+
+<div class="grid">
+    <div class="card" ng-repeat="item in converted">
+        <img ng-src="{{item.img}}">
+        <p>{{item.letter}}</p>
+    </div>
+</div>

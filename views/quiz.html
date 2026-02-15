@@ -1,0 +1,13 @@
+<h2>Quiz Mode</h2>
+
+<p>Score: {{score}}</p>
+
+<div class="card">
+    <img ng-src="{{currentQuestion.img}}">
+</div>
+
+<div class="options">
+    <button ng-repeat="option in options" ng-click="checkAnswer(option)">
+        {{option}}
+    </button>
+</div>
